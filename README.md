@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [FastLanes: Next-gen File Format [pdf]](https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf)
-- [Knuth: Moratorium on Error Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
-- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
-- [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
-- [Google&#39;s DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
+- [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
+- [Patrick Collison you are WRONG about street furniture!!!](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
+- [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
+- [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
+- [1984 Hosting services are currently being brought back online](https://1984.hosting/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
