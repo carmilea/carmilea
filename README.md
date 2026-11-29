@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Show HN: Peat, a fork of Neon&#39;s serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
-- [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked)
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
-- [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
-- [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
+- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
+- [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+- [An Update from Lapham&#39;s Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
+- [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
+- [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
 <!-- BLOG-POST-LIST:END -->
 
 ---
