@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
-- [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
-- [An Update from Lapham&#39;s Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
-- [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
-- [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
+- [Claude can directly insert backdoors in VLMs using weight-space programming](https://arxiv.org/abs/2611.27425)
+- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+- [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
+- [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
+- [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
