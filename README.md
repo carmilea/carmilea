@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
-- [Patrick Collison you are WRONG about street furniture!!!](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
-- [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
-- [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
-- [1984 Hosting services are currently being brought back online](https://1984.hosting/)
+- [Show HN: Peat, a fork of Neon&#39;s serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
+- [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked)
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+- [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
+- [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
