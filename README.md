@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Claude can directly insert backdoors in VLMs using weight-space programming](https://arxiv.org/abs/2611.27425)
-- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
-- [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
-- [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
-- [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
+- [Claude and I Found a Dwarf Planet Candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+- [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
+- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
+- [Increased Capacity Amplifies Direction](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html)
+- [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)
 <!-- BLOG-POST-LIST:END -->
 
 ---
