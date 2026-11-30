@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
-- [Sudoku&#39;s Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-- [Lessons from Charlie Munger&#39;s Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
-- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896)
-- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
+- [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
+- [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
+- [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405)
+- [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
