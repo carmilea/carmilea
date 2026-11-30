@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Claude and I Found a Dwarf Planet Candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-- [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
-- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
-- [Increased Capacity Amplifies Direction](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html)
-- [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)
+- [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
+- [Sudoku&#39;s Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+- [Lessons from Charlie Munger&#39;s Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
+- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896)
+- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
 <!-- BLOG-POST-LIST:END -->
 
 ---
