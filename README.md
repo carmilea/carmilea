@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
-- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
-- [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
-- [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405)
-- [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)
+- [Bob&#39;s Company](https://lucumr.pocoo.org/2026/11/28/bob/)
+- [C++ Needs to Catch Up, and Fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
+- [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/)
+- [Cause of FAA systems failure that grounded flights nationwide identified](https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html)
 <!-- BLOG-POST-LIST:END -->
 
 ---
