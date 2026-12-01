@@ -45,11 +45,11 @@
 ### 📺  YouTube Videos of Interest
 
 <!-- YOUTUBE:START -->
+- [2026 H2O AI 100 Nasdaq Tower Reel](https://www.youtube.com/watch?v=8SlTUv-bBzA)
+- [What Is Enterprise h2oGPTe?  | h2oGPTe Starter Course](https://www.youtube.com/watch?v=0vtdeZu852w)
 - [Supervised, Unsupervised, Classification &amp; Regression: The Building Blocks of Prediction](https://www.youtube.com/watch?v=iv38sdN0Jk8)
 - [Get certified now with H2O.ai University](https://www.youtube.com/shorts/wIQSx6VSPN0)
 - [AI Fundamentals Glossary - Course Wrap Up](https://www.youtube.com/watch?v=KtyvNlnkPF4)
-- [The Data Science Lifecycle: From Feature Engineering to Model Scoring](https://www.youtube.com/watch?v=-DdBJqSqEvE)
-- [Responsible AI for Enterprise Leaders | H2O.ai](https://www.youtube.com/watch?v=grTVrTmuegk)
 <!-- YOUTUBE:END -->
 
 
