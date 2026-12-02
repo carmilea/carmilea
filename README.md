@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)
-- [Bob&#39;s Company](https://lucumr.pocoo.org/2026/11/28/bob/)
-- [C++ Needs to Catch Up, and Fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
-- [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/)
-- [Cause of FAA systems failure that grounded flights nationwide identified](https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html)
+- [Minimal dark mode styles for Hacker News](https://antonz.org/hn-dark-mode/)
+- [Cognitive Surrender – Addyosmani.com](https://addyosmani.com/blog/cognitive-surrender/)
+- [TinyGo 0.45.0 Released](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
+- [OpenMono: The open-source mono font](https://openmono.com/)
+- [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)
 <!-- BLOG-POST-LIST:END -->
 
 ---
