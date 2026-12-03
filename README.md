@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Minimal dark mode styles for Hacker News](https://antonz.org/hn-dark-mode/)
-- [Cognitive Surrender – Addyosmani.com](https://addyosmani.com/blog/cognitive-surrender/)
-- [TinyGo 0.45.0 Released](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
-- [OpenMono: The open-source mono font](https://openmono.com/)
-- [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)
+- [Free weekly UK online supermarket shelf-price index &lpar;CC BY 4.0 CSV&rpar;](https://data.yappman.com/shelf-price-index/)
+- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
+- [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
+- [Jiga &lpar;YC W21&rpar; Is Hiring Staff Product Manager to Make Manufacturing Great Again](https://jiga.io/about-us/)
+- [Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy)
 <!-- BLOG-POST-LIST:END -->
 
 ---
