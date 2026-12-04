@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Free weekly UK online supermarket shelf-price index &lpar;CC BY 4.0 CSV&rpar;](https://data.yappman.com/shelf-price-index/)
-- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
-- [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
-- [Jiga &lpar;YC W21&rpar; Is Hiring Staff Product Manager to Make Manufacturing Great Again](https://jiga.io/about-us/)
-- [Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy)
+- [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/)
+- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
+- [OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot;](https://futurism.com/artificial-intelligence/openai-financial-trouble)
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 <!-- BLOG-POST-LIST:END -->
 
 ---
