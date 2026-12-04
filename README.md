@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
-- [HN Jobs Trends](https://hnjobs.mathieularose.com/)
-- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
-- [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/)
-- [Richest 0.01% of Americans now hold their largest share of wealth in US history](https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j)
+- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
+- [Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
+- [Post-Quantum GitHub SSH](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
+- [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
+- [Show HN: AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
