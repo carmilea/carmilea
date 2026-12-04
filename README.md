@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/)
-- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
-- [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
-- [OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot;](https://futurism.com/artificial-intelligence/openai-financial-trouble)
-- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+- [HN Jobs Trends](https://hnjobs.mathieularose.com/)
+- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
+- [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/)
+- [Richest 0.01% of Americans now hold their largest share of wealth in US history](https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j)
 <!-- BLOG-POST-LIST:END -->
 
 ---
