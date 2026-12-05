@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Pipedream Cybersecurity Incident](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
-- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
-- [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
-- [Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let&#39;s Encrypt Cert](https://www.triplebit.org/blog/pqc-2026-caddy/)
-- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+- [Cryptography changes in OpenSSH &lpar;in OpenBSD -current&rpar;](https://www.undeadly.org/cgi?action=article;sid=20261205121940)
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
+- [AI Cyberattack on the Government of Canada has left defence vulnerable](https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/)
+- [Pond – A Linux Operating System](https://www.butterfly.so/pond)
+- [Exercise may increase muscle size primarily by reducing protein breakdown](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
 <!-- BLOG-POST-LIST:END -->
 
 ---
