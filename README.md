@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Cryptography changes in OpenSSH &lpar;in OpenBSD -current&rpar;](https://www.undeadly.org/cgi?action=article;sid=20261205121940)
-- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
-- [AI Cyberattack on the Government of Canada has left defence vulnerable](https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/)
-- [Pond – A Linux Operating System](https://www.butterfly.so/pond)
-- [Exercise may increase muscle size primarily by reducing protein breakdown](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
+- [Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com)
+- [RSS Still Works](https://toolbox.rss.here.now/)
+- [Royal Society Publishing Photography Competition Finalists 2026](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/)
+- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no)
+- [Brazil Sends Google the Bill for YouTube&#39;s Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
