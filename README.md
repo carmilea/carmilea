@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com)
-- [RSS Still Works](https://toolbox.rss.here.now/)
-- [Royal Society Publishing Photography Competition Finalists 2026](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/)
-- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no)
-- [Brazil Sends Google the Bill for YouTube&#39;s Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/)
+- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+- [A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto](https://polyproto.org/blog/2026/12/04/pqc-situation/)
+- [Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway &lpar;973 RPS, 13.5 MB RAM&rpar;](https://github.com/csa7mdm/a2a-gateway)
+- [Pioneer Head Unit Animations](https://github.com/youxufkhan/carozerra)
+- [New York court bars Kalshi from offering sports bets to users under 21](https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
