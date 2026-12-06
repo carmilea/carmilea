@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Cracking the cryptogram in a Zürich law firm&#39;s window](https://www.dogatekin.com/blog/zurich-cryptogram/)
-- [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en)
-- [OpenAI&#39;s CFO reveals &quot;$3B ad run rate&quot; was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268)
-- [Mt. Gox still hasn&#39;t finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)
-- [Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project](https://rootbar.app/)
+- [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
+- [Lisp machines refuse to stay consigned to the parentheses of history](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377)
+- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)
+- [Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU](http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html)
+- [Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2](https://ashutoshai.com/showcase/guides/local-family-medical-companion)
 <!-- BLOG-POST-LIST:END -->
 
 ---
