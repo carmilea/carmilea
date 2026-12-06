@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
-- [A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto](https://polyproto.org/blog/2026/12/04/pqc-situation/)
-- [Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway &lpar;973 RPS, 13.5 MB RAM&rpar;](https://github.com/csa7mdm/a2a-gateway)
-- [Pioneer Head Unit Animations](https://github.com/youxufkhan/carozerra)
-- [New York court bars Kalshi from offering sports bets to users under 21](https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/)
+- [Cracking the cryptogram in a Zürich law firm&#39;s window](https://www.dogatekin.com/blog/zurich-cryptogram/)
+- [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en)
+- [OpenAI&#39;s CFO reveals &quot;$3B ad run rate&quot; was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268)
+- [Mt. Gox still hasn&#39;t finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)
+- [Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project](https://rootbar.app/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
