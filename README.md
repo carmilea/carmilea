@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
-- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
-- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
-- [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
-- [Security Incident Follow-Up](https://hex.pm/blog/security-incident-follow-up)
+- [Zeit AI &lpar;YC S24&rpar; is hiring a product engineer &lpar;London&rpar;](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593)
+- [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
+- [Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/)
+- [Allstate CEO: widespread tech outage was &#39;necessary&#39; and done &#39;intentionally&#39;](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+- [Finding a zero-day RCE in Zoom&#39;s custom video codec](https://mrbruh.com/zoom/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
