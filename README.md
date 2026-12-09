@@ -47,9 +47,9 @@
 <!-- YOUTUBE:START -->
 - [Predict Your Data in Excel with TabH2O](https://www.youtube.com/shorts/aQGuXfxiU_M)
 - [2026 H2O AI 100 Nasdaq Tower Reel](https://www.youtube.com/watch?v=8SlTUv-bBzA)
-- [What Is Enterprise h2oGPTe?  | h2oGPTe Starter Course](https://www.youtube.com/watch?v=0vtdeZu852w)
 - [Supervised, Unsupervised, Classification &amp; Regression: The Building Blocks of Prediction](https://www.youtube.com/watch?v=iv38sdN0Jk8)
 - [Get certified now with H2O.ai University](https://www.youtube.com/shorts/wIQSx6VSPN0)
+- [AI Fundamentals Glossary - Course Wrap Up](https://www.youtube.com/watch?v=KtyvNlnkPF4)
 <!-- YOUTUBE:END -->
 
 
