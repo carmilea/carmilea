@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Vega](https://www.nianticspatial.com/blog/vega)
-- [Why I worry about superhuman AI persuasion](https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion)
-- [A.I. may threaten vital tool for digital security, NSA fears](https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ)
-- [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
-- [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
+- [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
+- [Apple launches iPhone which can be restricted remotely for missed payments](https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/)
+- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
+- [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
+- [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
 <!-- BLOG-POST-LIST:END -->
 
 ---
