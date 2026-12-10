@@ -45,11 +45,11 @@
 ### 📺  YouTube Videos of Interest
 
 <!-- YOUTUBE:START -->
+- [SingleStore Fall 2026 Release: Zero-Copy Database Sharing Demo](https://www.youtube.com/watch?v=mC8Lae4P0Bo)
 - [[Webinar] Inside TimeH2O with Sri Ambati and The Kaggle Grandmasters](https://www.youtube.com/watch?v=HIwPWV3arHk)
 - [Predict Your Data in Excel with TabH2O](https://www.youtube.com/shorts/aQGuXfxiU_M)
 - [2026 H2O AI 100 Nasdaq Tower Reel](https://www.youtube.com/watch?v=8SlTUv-bBzA)
 - [Supervised, Unsupervised, Classification &amp; Regression: The Building Blocks of Prediction](https://www.youtube.com/watch?v=iv38sdN0Jk8)
-- [Get certified now with H2O.ai University](https://www.youtube.com/shorts/wIQSx6VSPN0)
 <!-- YOUTUBE:END -->
 
 
