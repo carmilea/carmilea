@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
-- [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
-- [France bill would jail Monero and crypto-mixer users for five years](https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s)
-- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
-- [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
+- [macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled](https://lapcatsoftware.com/articles/2026/12/3.html)
+- [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold)
+- [Show HN: Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1)
+- [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
+- [A bill to provide for federal oversight of frontier AI [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 <!-- BLOG-POST-LIST:END -->
 
 ---
