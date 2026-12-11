@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [US govt and frontier AI labs plotting to quickly kill off open-weight AI models](https://twitter.com/franzbruckhoff/status/2130839147124519241)
-- [An Anthropic AI tried to hide its thinking in a made-up language](https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained)
-- [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
-- [A Show HN with 2 points and no comments got 60 cold emails](https://eskibars.github.io/eskibars/HN-50694644/)
-- [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+- [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
+- [What insurance claims say about Waymo safety](https://www.swissre.com/reinsurance/insights/waymo-safety.html)
+- [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
+- [Dark Mode for HN &lpar;Request&rpar;](https://news.ycombinator.com/item?id=50856923)
 <!-- BLOG-POST-LIST:END -->
 
 ---
