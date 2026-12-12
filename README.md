@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-- [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
-- [What insurance claims say about Waymo safety](https://www.swissre.com/reinsurance/insights/waymo-safety.html)
-- [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
-- [Dark Mode for HN &lpar;Request&rpar;](https://news.ycombinator.com/item?id=50856923)
+- [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
+- [One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)
+- [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
+- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
+- [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
