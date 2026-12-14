@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
-- [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
-- [A list of 300+ Android phones running iOS 16.7 to iOS 27](https://hackios.appaiproxy.com/)
-- [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
-- [Apple&#39;s password reset is offline with error 503](https://iforgot.apple.com/)
+- [Instagram, WhatsApp, Muse, and other Meta products down](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/)
+- [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
+- [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
+- [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
+- [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
