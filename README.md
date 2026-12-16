@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
-- [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
-- [Brazil&#39;s Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
-- [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)
+- [Protect Open Models. Protect Free Speech. Protect American Innovation](https://openintelligence.foundation/protect-open-models/)
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
+- [Hospital closures cut patient mortality by shifting patients to better hospitals](https://www.aeaweb.org/articles?id=10.1257/aer.20231366)
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+- [AI was cheap until we couldn&#39;t work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
