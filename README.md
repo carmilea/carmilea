@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Protect Open Models. Protect Free Speech. Protect American Innovation](https://openintelligence.foundation/protect-open-models/)
-- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
-- [Hospital closures cut patient mortality by shifting patients to better hospitals](https://www.aeaweb.org/articles?id=10.1257/aer.20231366)
-- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
-- [AI was cheap until we couldn&#39;t work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+- [TrueVault &lpar;YC W14&rpar; Is Hiring an AE and a Customer Success Engineer](https://www.ycombinator.com/companies/truevault)
+- [10 years after &quot;stop training radiologists&quot;, AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
+- [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
+- [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
+- [New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
 <!-- BLOG-POST-LIST:END -->
 
 ---
