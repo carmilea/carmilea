@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [TrueVault &lpar;YC W14&rpar; Is Hiring an AE and a Customer Success Engineer](https://www.ycombinator.com/companies/truevault)
-- [10 years after &quot;stop training radiologists&quot;, AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
-- [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
-- [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
-- [New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
+- [OpenCode – Degraded Performance](https://opencode.ai/status/)
+- [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
+- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+- [Own Your Phone Initiative](https://www.ownyourphone.org/)
+- [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html)
 <!-- BLOG-POST-LIST:END -->
 
 ---
