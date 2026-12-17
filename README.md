@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
-- [Show HN: Math 3.0 – Math textbooks with Lean](https://math3.tamnd.com/)
-- [Reflections on xkcd&#39;s “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
-- [A woman buried in France 23k years ago carried Siberian DNA](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
-- [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#39;MD5&#39;](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
+- [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)
+- [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201)
+- [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+- [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
+- [Bill C-22 Creates the Data Target Ottawa&#39;s Own Threat Assessment Warns About](https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
