@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)
-- [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201)
-- [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
-- [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
-- [Bill C-22 Creates the Data Target Ottawa&#39;s Own Threat Assessment Warns About](https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/)
+- [9.6 CVE in RedHat&#39;s Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
+- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
+- [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
 <!-- BLOG-POST-LIST:END -->
 
 ---
