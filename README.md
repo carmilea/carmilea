@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [OpenCode – Degraded Performance](https://opencode.ai/status/)
-- [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
-- [Own Your Phone Initiative](https://www.ownyourphone.org/)
-- [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html)
+- [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#39;MD5&#39;](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
+- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
+- [Canada&#39;s Bill C-22 has received royal assent](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
+- [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
 <!-- BLOG-POST-LIST:END -->
 
 ---
