@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
+- [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
+- [Show HN: Math 3.0 – Math textbooks with Lean](https://math3.tamnd.com/)
+- [Reflections on xkcd&#39;s “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
+- [A woman buried in France 23k years ago carried Siberian DNA](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 - [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#39;MD5&#39;](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
-- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
-- [Canada&#39;s Bill C-22 has received royal assent](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
-- [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
 <!-- BLOG-POST-LIST:END -->
 
 ---
