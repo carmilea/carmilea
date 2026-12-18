@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
-- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
-- [The Hacker News community in your city](https://meet.hn)
-- [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
-- [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
+- [Contabo got pwned. How bad is it? They&#39;d like to know too](https://chalmovsky.com/posts/contabo)
+- [Using Apple&#39;s foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
+- [Long Live Anna&#39;s Archive](https://murugappan.com/long-live-annas-archive/)
+- [The irony behind Anna&#39;s Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
+- [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
 <!-- BLOG-POST-LIST:END -->
 
 ---
