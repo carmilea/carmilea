@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [9.6 CVE in RedHat&#39;s Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
-- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
-- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
-- [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
+- [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
+- [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
+- [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
+- [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
+- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
