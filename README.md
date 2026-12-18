@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Contabo got pwned. How bad is it? They&#39;d like to know too](https://chalmovsky.com/posts/contabo)
-- [Using Apple&#39;s foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
-- [Long Live Anna&#39;s Archive](https://murugappan.com/long-live-annas-archive/)
-- [The irony behind Anna&#39;s Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
-- [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
+- [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
+- [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
+- [DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate](https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/)
+- [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
+- [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
 <!-- BLOG-POST-LIST:END -->
 
 ---
