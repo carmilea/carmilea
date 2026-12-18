@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
-- [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
-- [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
-- [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
-- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
+- [The Hacker News community in your city](https://meet.hn)
+- [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
+- [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
