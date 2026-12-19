@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
-- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-- [Muse Video 2](https://dev.meta.ai/models/muse-video)
-- [Three bugs in Anthropic&#39;s verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
+- [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/)
+- [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
+- [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites)
+- [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
