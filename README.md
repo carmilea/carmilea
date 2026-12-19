@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Immich v4.0](https://immich.app/blog/v4.0.0-release)
-- [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
-- [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
-- [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
+- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
+- [Muse Video 2](https://dev.meta.ai/models/muse-video)
+- [Three bugs in Anthropic&#39;s verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
