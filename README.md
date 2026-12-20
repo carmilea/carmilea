@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
-- [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
-- [US found forever chemicals, sewage sludge in milk, beef; downplayed risk](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
-- [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
-- [Google confirms sign-in requirement for extensive search results](https://www.androidauthority.com/google-search-account-comment-3747661/)
+- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+- [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
+- [Lode Runner 2099 &lpar;now with online vs/coop play&rpar;](https://loderunner2099.techpique.com)
+- [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442)
 <!-- BLOG-POST-LIST:END -->
 
 ---
