@@ -47,9 +47,9 @@
 <!-- YOUTUBE:START -->
 - [[H2O.ai Meetup] How H2O-Lightning-31B Ranked #1 on JevBench](https://www.youtube.com/watch?v=LNW6PXyNmlU)
 - [H2O.ai: The Trusted Sovereign AI Platform](https://www.youtube.com/watch?v=4sv8dOho6hM)
-- [SingleStore Fall 2026 Release: Zero-Copy Database Sharing Demo](https://www.youtube.com/watch?v=mC8Lae4P0Bo)
 - [[Webinar] Inside TimeH2O with Sri Ambati and The Kaggle Grandmasters](https://www.youtube.com/watch?v=HIwPWV3arHk)
 - [Predict Your Data in Excel with TabH2O](https://www.youtube.com/shorts/aQGuXfxiU_M)
+- [2026 H2O AI 100 Nasdaq Tower Reel](https://www.youtube.com/watch?v=8SlTUv-bBzA)
 <!-- YOUTUBE:END -->
 
 
