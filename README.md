@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [OpenAI&#39;s proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026)
+- [AMD&#39;s Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
+- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
+- [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
+- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
 - [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
-- [Finding a zero-day RCE in Zoom&#39;s custom video codec](https://mrbruh.com/zoom/#exploitation)
-- [Don&#39;t pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
-- [SSHush – a policy-aware SSH agent](https://sshu.sh/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
