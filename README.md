@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
+- [&#39;Strict liability&#39;: The legal standard states are using to try to rein in AI](https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348)
+- [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
+- [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
+- [I got a live feed of everyone&#39;s Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 - [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
-- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
-- [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
-- [Lode Runner 2099 &lpar;now with online vs/coop play&rpar;](https://loderunner2099.techpique.com)
-- [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442)
 <!-- BLOG-POST-LIST:END -->
 
 ---
