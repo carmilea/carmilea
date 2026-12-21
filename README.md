@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [&#39;Strict liability&#39;: The legal standard states are using to try to rein in AI](https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348)
-- [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
-- [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
-- [I got a live feed of everyone&#39;s Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
-- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+- [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
+- [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923)
+- [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
+- [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
+- [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
