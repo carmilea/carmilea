@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
-- [OpenAI Voyager announced](https://openai.com/index/voyager/)
-- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
-- [Brain adapts to robotic &#39;Third Thumb&#39; almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
-- [I am not afraid for the future of mathematics](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/)
+- [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/)
+- [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
+- [Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356)
+- [Portugal&#39;s largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
+- [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285)
 <!-- BLOG-POST-LIST:END -->
 
 ---
