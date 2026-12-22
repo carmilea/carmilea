@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
-- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
-- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
-- [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
-- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+- [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
+- [Unofficial My Dacia &lpar;Renault&rpar; API – auth flow, 96 endpoint templates, CLI](https://github.com/AdamBoulton/dacia-api)
+- [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
+- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
+- [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
 <!-- BLOG-POST-LIST:END -->
 
 ---
