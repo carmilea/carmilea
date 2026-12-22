@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
-- [Unofficial My Dacia &lpar;Renault&rpar; API – auth flow, 96 endpoint templates, CLI](https://github.com/AdamBoulton/dacia-api)
-- [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
-- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
-- [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
+- [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)
+- [Cyberattack Forces Japan&#39;s Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
+- [Rattle, Anthropic&#39;s new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)
+- [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
+- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
 <!-- BLOG-POST-LIST:END -->
 
 ---
