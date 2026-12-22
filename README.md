@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/)
-- [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
-- [Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356)
-- [Portugal&#39;s largest bank shuts website and app after cyberattack](https://www.cgd.pt/)
-- [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285)
+- [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
+- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+- [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
