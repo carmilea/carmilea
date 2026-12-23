@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)
-- [Cyberattack Forces Japan&#39;s Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
-- [Rattle, Anthropic&#39;s new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)
-- [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
-- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
+- [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
+- [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
+- [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
+- [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
+- [An update on OpenAI&#39;s approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
