@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Digikey Dynamic Pricing](https://news.ycombinator.com/item?id=51023937)
-- [Is Technological Stagnation Behind Construction&#39;s Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
-- [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
-- [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
-- [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds)
+- [Perplexity for Engineering](https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering)
+- [Reverse-engineering a tiny 1980s chip that plays Christmas tunes](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
+- [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
+- [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)
+- [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)
 <!-- BLOG-POST-LIST:END -->
 
 ---
