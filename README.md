@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
-- [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
-- [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
-- [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
-- [An update on OpenAI&#39;s approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
+- [METR Independent Assessment of Anthropic&#39;s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+- [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
+- [A simple trick to fix the data center debate](https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/)
+- [Andreessen Horowitz has invested in &#39;nudify&#39; apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
+- [JP Morgan AI Tracker report [pdf]](https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf)
 <!-- BLOG-POST-LIST:END -->
 
 ---
