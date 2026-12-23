@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [METR Independent Assessment of Anthropic&#39;s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
-- [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
-- [A simple trick to fix the data center debate](https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/)
-- [Andreessen Horowitz has invested in &#39;nudify&#39; apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
-- [JP Morgan AI Tracker report [pdf]](https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf)
+- [Digikey Dynamic Pricing](https://news.ycombinator.com/item?id=51023937)
+- [Is Technological Stagnation Behind Construction&#39;s Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
+- [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
+- [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
+- [What Claude 3D Builds produces](https://compilecad.com/claude-3d-builds)
 <!-- BLOG-POST-LIST:END -->
 
 ---
