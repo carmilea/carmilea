@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208)
-- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
-- [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
-- [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
-- [Loyal Puli 1.5](https://loyal.ai/puli1.5)
+- [Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf)
+- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
+- [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
+- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 <!-- BLOG-POST-LIST:END -->
 
 ---
