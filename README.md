@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [I Won Fabraix&#39;s Playground Challenge. Then They Asked for My ID](https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid)
-- [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
-- [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
-- [OneText &lpar;YC W23&rpar; Is Hiring an Engineering Leader &lpar;Remote or SF Bay Area&rpar;](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
-- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
+- [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208)
+- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
+- [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+- [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+- [Loyal Puli 1.5](https://loyal.ai/puli1.5)
 <!-- BLOG-POST-LIST:END -->
 
 ---
