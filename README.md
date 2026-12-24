@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
-- [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
-- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
-- [Neon vs. Opus: we measured what benchmarks can&#39;t tell you](https://devin.ai/blog/neon-vs-opus)
-- [DOSember 2026: Super VGA and the Edge of Yesterday](https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/)
+- [I Won Fabraix&#39;s Playground Challenge. Then They Asked for My ID](https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid)
+- [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
+- [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
+- [OneText &lpar;YC W23&rpar; Is Hiring an Engineering Leader &lpar;Remote or SF Bay Area&rpar;](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
+- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
