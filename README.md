@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Perplexity for Engineering](https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering)
-- [Reverse-engineering a tiny 1980s chip that plays Christmas tunes](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
-- [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
-- [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)
-- [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)
+- [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
+- [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
+- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
+- [Neon vs. Opus: we measured what benchmarks can&#39;t tell you](https://devin.ai/blog/neon-vs-opus)
+- [DOSember 2026: Super VGA and the Edge of Yesterday](https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
