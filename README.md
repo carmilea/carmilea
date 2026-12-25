@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [CollectWise &lpar;YC F24&rpar; Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
-- [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
-- [Evenlab, a new color space](https://meetevenlab.vercel.app/)
-- [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
-- [Windows 3.1 source code from OS/2 leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
+- [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)
+- [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
+- [I think I suffer from what I&#39;d call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633)
+- [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
+- [Inference Cooperative is AI under users&#39; control](https://docs.inference.coop/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
