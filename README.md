@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)
-- [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
-- [I think I suffer from what I&#39;d call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633)
-- [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
-- [Inference Cooperative is AI under users&#39; control](https://docs.inference.coop/)
+- [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)
+- [/visualize &lpar;open-source skill to visualize anything&rpar;](https://aaryan1524.github.io/Visualize/)
+- [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)
+- [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
+- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
