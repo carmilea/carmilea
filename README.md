@@ -58,10 +58,10 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf)
-- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
+- [Meta&#39;s legal exposure for spammy ads isn&#39;t going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
+- [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
+- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
 - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
-- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)
 - [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 <!-- BLOG-POST-LIST:END -->
 
