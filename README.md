@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
-- [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)
-- [Turns Out OpenAI&#39;s Agents Going Rogue and Creating a Daughter Was Bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
-- [US warship spotted off Cuba as fears of military strike mount](https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/)
-- [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
+- [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
+- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)
+- [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
+- [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 <!-- BLOG-POST-LIST:END -->
 
 ---
