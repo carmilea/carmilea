@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)
-- [/visualize &lpar;open-source skill to visualize anything&rpar;](https://aaryan1524.github.io/Visualize/)
-- [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)
-- [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
-- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+- [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
+- [Thin NbP wires outperform copper in computer chips – ASM International](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
+- [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
+- [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)
+- [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
