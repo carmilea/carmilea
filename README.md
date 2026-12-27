@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
-- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)
-- [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
-- [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+- [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
+- [Can AI Do Your Taxes? Not Quite Yet](https://blog.colelabs.dev/posts/irs-solving-part1/)
+- [State of Obsidian 2026](https://obsidian.md/2026/)
+- [Reflections on Gandhi &lpar;1949&rpar;](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
+- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 <!-- BLOG-POST-LIST:END -->
 
 ---
