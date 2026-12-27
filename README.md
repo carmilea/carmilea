@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
-- [Can AI Do Your Taxes? Not Quite Yet](https://blog.colelabs.dev/posts/irs-solving-part1/)
-- [State of Obsidian 2026](https://obsidian.md/2026/)
-- [Reflections on Gandhi &lpar;1949&rpar;](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
-- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+- [Europe builds world-class EVs – but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
+- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
+- [New Model Decay](https://jeremycai.com/writing/new-model-decay)
+- [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
+- [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
 <!-- BLOG-POST-LIST:END -->
 
 ---
