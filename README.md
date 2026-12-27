@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Europe builds world-class EVs – but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
-- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
-- [New Model Decay](https://jeremycai.com/writing/new-model-decay)
-- [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
-- [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
+- [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
+- [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
+- [Why you should still hire human engineers](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
+- [&quot;Goodbye, World &quot; A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
+- [New Collision Attacks on SHA-512 &lpar;37- and 38-step practical collisions&rpar;](https://eprint.iacr.org/2026/3595)
 <!-- BLOG-POST-LIST:END -->
 
 ---
