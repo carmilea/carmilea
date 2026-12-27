@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
-- [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
-- [Why you should still hire human engineers](https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)
-- [&quot;Goodbye, World &quot; A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
-- [New Collision Attacks on SHA-512 &lpar;37- and 38-step practical collisions&rpar;](https://eprint.iacr.org/2026/3595)
+- [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
+- [Tell HN: Dot refuses to run sudo, lies about reason](https://news.ycombinator.com/item?id=51076681)
+- [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
+- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
+- [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
 <!-- BLOG-POST-LIST:END -->
 
 ---
