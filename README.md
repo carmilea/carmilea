@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
-- [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
-- [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
-- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
-- [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
+- [Magic the Gathering and D&amp;D staff have unionized](https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory)
+- [QBasically](https://www.qbasically.com/)
+- [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
+- [Cacti flaw &lpar;CVSS 9.8&rpar;: unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)
+- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
