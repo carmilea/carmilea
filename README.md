@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Anthropic engineer argues Claude should have conditional lethal authority](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20)
-- [Everything Wrong With Anubis&lpar;&#39;s default configuration&rpar;](https://hackerdude.tech/vault/Anubis/)
-- [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
-- [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
-- [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
+- [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
+- [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
+- [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
+- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
+- [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
