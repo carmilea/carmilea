@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
-- [Inference Cooperative](https://inference.coop/)
-- [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/)
-- [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)
-- [The CIA&#39;s Covert Playbook in Cuba: An &quot;Amtrunk&quot; Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
+- [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
+- [rm -rf /usr &lpar;2011&rpar;](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+- [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
+- [Every &quot;rogue AI&quot; incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/)
+- [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
