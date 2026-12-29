@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
-- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
-- [In a first, top Asian automakers set to outsell Detroit&#39;s Big 3 in U.S.](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)
-- [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
-- [What is &quot;Glistening Summit&quot;? Evidence of more fingerprinting inside Claude](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/)
+- [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
+- [String operations are evil, pick a better data structure instead](https://boppreh.com/strings)
+- [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
+- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
+- [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 <!-- BLOG-POST-LIST:END -->
 
 ---
