@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Magic the Gathering and D&amp;D staff have unionized](https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory)
-- [QBasically](https://www.qbasically.com/)
-- [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
-- [Cacti flaw &lpar;CVSS 9.8&rpar;: unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)
-- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
+- [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
+- [Inference Cooperative](https://inference.coop/)
+- [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/)
+- [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)
+- [The CIA&#39;s Covert Playbook in Cuba: An &quot;Amtrunk&quot; Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
 <!-- BLOG-POST-LIST:END -->
 
 ---
