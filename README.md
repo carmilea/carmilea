@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [The end of coding, and the beginning of doing](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/)
-- [1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives](https://www.youtube.com/watch?v=JqJ159pngY8)
-- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
-- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
-- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
+- [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
+- [RSS is the best social media network/platform/protocol](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+- [Terminal Graphics Kit](https://www.tgk.dev/)
+- [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
+- [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
 <!-- BLOG-POST-LIST:END -->
 
 ---
