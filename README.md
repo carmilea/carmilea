@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
-- [String operations are evil, pick a better data structure instead](https://boppreh.com/strings)
-- [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
-- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
-- [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+- [France&#39;s National Assembly website defaced](https://www.assemblee-nationale.fr/)
+- [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)
+- [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
+- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
