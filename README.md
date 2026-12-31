@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
-- [RSS is the best social media network/platform/protocol](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
-- [Terminal Graphics Kit](https://www.tgk.dev/)
-- [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
-- [Past Imperfect: The art of telling the full story](https://yalereview.org/article/yiyun-li-past-imperfect)
+- [Tactical Lessons of the Gaza War: 2023-2026 [pdf]](https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf)
+- [Computer, Please](https://computerplease.dev/)
+- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
+- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+- [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
