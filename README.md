@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Tactical Lessons of the Gaza War: 2023-2026 [pdf]](https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf)
-- [Computer, Please](https://computerplease.dev/)
-- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
-- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-- [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
+- [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
+- [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
+- [Sri Lankan &#39;academy&#39; trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- [California outlaws free AI tools that won&#39;t tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
 <!-- BLOG-POST-LIST:END -->
 
 ---
