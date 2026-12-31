@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
-- [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
-- [Sri Lankan &#39;academy&#39; trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
-- [California outlaws free AI tools that won&#39;t tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
+- [Packages.ubuntu.com certificate expired on 12/30/2026](https://packages.ubuntu.com/)
+- [Google Glasses](https://glasses.google/)
+- [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
+- [US National Debt Reaches $40.86T](https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708)
+- [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
 <!-- BLOG-POST-LIST:END -->
 
 ---
