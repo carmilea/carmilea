@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
-- [Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)
-- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
-- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
-- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
+- [Functor, Applicative, Monad](https://vitez.me/functor-applicative-monad)
+- [Alternative Firmware for Oasis Mini Sand Tables](https://thrl.ing/)
+- [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21)
+- [We exposed customer account details on December 30](https://37signals.com/notice/2026-12-30/post-mortem)
+- [Public Domain Day 2027 in Literature](https://standardebooks.org/blog/public-domain-day-2027)
 <!-- BLOG-POST-LIST:END -->
 
 ---
