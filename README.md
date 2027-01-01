@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Ask HN: What explains Anthropic&#39;s recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488)
-- [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
-- [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
-- [Open Problems in History](https://historyproblems.com/about)
-- [Satoshi&#39;s miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
+- [Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)
+- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
+- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
