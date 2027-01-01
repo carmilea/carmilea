@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Functor, Applicative, Monad](https://vitez.me/functor-applicative-monad)
-- [Alternative Firmware for Oasis Mini Sand Tables](https://thrl.ing/)
-- [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21)
-- [We exposed customer account details on December 30](https://37signals.com/notice/2026-12-30/post-mortem)
-- [Public Domain Day 2027 in Literature](https://standardebooks.org/blog/public-domain-day-2027)
+- [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
+- [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
+- [Helios &lpar;YC F26&rpar; Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer)
+- [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
+- [The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
