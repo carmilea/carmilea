@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Packages.ubuntu.com certificate expired on 12/30/2026](https://packages.ubuntu.com/)
-- [Google Glasses](https://glasses.google/)
-- [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
-- [US National Debt Reaches $40.86T](https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708)
-- [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
+- [Ask HN: What explains Anthropic&#39;s recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488)
+- [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
+- [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
+- [Open Problems in History](https://historyproblems.com/about)
+- [Satoshi&#39;s miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
