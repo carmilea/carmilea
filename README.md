@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
+- [174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+- [OpenAudible has been discontinued](https://openaudible.org/)
+- [Outperforming Rust&#39;s HashMap with 300 Lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
 - [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
-- [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
-- [Helios &lpar;YC F26&rpar; Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer)
-- [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
-- [The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
