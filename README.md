@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [Universities are dead. You just haven&#39;t noticed yet](https://dusted.codes/universities-are-already-dead)
-- [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8)
-- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
-- [Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
-- [StarCraft Ghost Full Game Restored &lpar;Mostly&rpar;](https://ghost.hack.build)
+- [&#39;Dracula,&#39; &#39;Frankenstein,&#39; and More Classics Enter the Public Domain in 2027](https://www.polygon.com/public-domain-list-2027/)
+- [Tell HN: Going back to hand coding feels great in 2027](https://news.ycombinator.com/item?id=51162049)
+- [Secret Messages in the New York Times](https://glthr.com/secret-messages-in-the-new-york-times)
+- [AI doesn&#39;t seem to have lifted productivity](https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity)
+- [How to Turn Off Smart TV Snooping Features](https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
