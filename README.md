@@ -58,11 +58,11 @@
 ### 📕  Blog Posts of Interest
 
 <!-- BLOG-POST-LIST:START -->
-- [174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike)
-- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
-- [OpenAudible has been discontinued](https://openaudible.org/)
-- [Outperforming Rust&#39;s HashMap with 300 Lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
-- [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
+- [Universities are dead. You just haven&#39;t noticed yet](https://dusted.codes/universities-are-already-dead)
+- [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8)
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+- [Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
+- [StarCraft Ghost Full Game Restored &lpar;Mostly&rpar;](https://ghost.hack.build)
 <!-- BLOG-POST-LIST:END -->
 
 ---
